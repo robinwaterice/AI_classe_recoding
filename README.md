@@ -1,5 +1,6 @@
 # AI_classe_recoding
 AI協作課程上課錄影
+
 2026_05_05_上午
 https://www.youtube.com/watch?v=A7VlJJpHfhs
 
